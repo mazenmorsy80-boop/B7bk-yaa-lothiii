@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: 'Arial', sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 600px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(0,0,0,0.4);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    .heart {
+      font-size: 28px;
+      margin-top: 20px;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+<script>
+  let pass = prompt(" 7122007 🎄");
+  if (pass !== "basmala") {
+    document.body.innerHTML = "<h2 style='color:white;text-align:center'>مش مسموح 😌</h2>";
+  }
+</script>
+
+<div class="card">
+  <h1>🎄 Merry Christmas 🎄</h1>
+
+  <p>
+    يمكن عمري ما كنت شاطر في الكلام،  
+    بس الحقيقة إن من أول ما دخلتي حياتي  
+    وأنا بقيت إنسان تاني خالص.  
+    <br><br>
+    بقيت أضحك أكتر، أستنى بكرة،  
+    وأحس إن في حد مستاهل الدنيا دي كلها.  
+    <br><br>
+    لو زعلتك قبل كده، سامحيني،  
+    ولو قصّرت، فده مش قلة حب  
+    ده عشان بحاول أتعلم إزاي أحب صح.  
+    <br><br>
+    كل اللي أتمناه  
+    إن كل كريسماس جاي  
+    نعدّيه سوا  
+    بنفس الضحكة  
+    ونفس القلب.
+  </p>
+
+  <div class="heart">❤️</div>
+
+  <p style="margin-top:20px;">
+    Merry Christmas, My Love
+  </p>
+</div>
+
+</body>
+</html>
